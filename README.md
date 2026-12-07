@@ -19,7 +19,7 @@ La versión original era inteligencia artificial clásica: reglas lógicas que e
 - **Acontecimientos raros**: frenesí alimenticio, mar bioluminiscente, lluvia de estrellas, eclipse, volcán submarino y marea roja.
 - **Protagonista del día**, con una cámara que lo sigue.
 - **Máquina del tiempo** para volver a cualquier día y reproducir la historia.
-- **Álbum de descubrimientos** e hitos en los días 100, 365 y 1000.
+- **Álbum de descubrimientos** e hitos en los días 100, 365 y 500 (ese día llega una visita muy especial).
 - **Sonidos** sintetizados en el navegador, sin archivos de audio.
 - El mundo se guarda en el navegador y sigue vivo mientras no estás.
 
