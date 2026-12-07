@@ -4,7 +4,7 @@
 
 *Un mar que evoluciona solo.*
 
-Hace 25 años programé en Prolog un acuario donde cada pez era un píxel que seguía reglas. Hoy ese mismo mundo evoluciona y aprende: cada pez tiene un pequeño cerebro de neuronas que hereda de su madre con mutaciones. Los que deciden mejor cuándo huir, comer o cazar sobreviven, y generación tras generación la especie aprende. Además, cada uno gana experiencia y recuerda dónde comió y dónde lo atacaron. Con los días nacen especies que nadie diseñó.
+En mi juventud programé en Prolog un acuario donde cada pez era un píxel que seguía reglas. Hoy ese mismo mundo evoluciona y aprende: cada pez tiene un pequeño cerebro de neuronas que hereda de su madre con mutaciones. Los que deciden mejor cuándo huir, comer o cazar sobreviven, y generación tras generación la especie aprende. Además, cada uno gana experiencia y recuerda dónde comió y dónde lo atacaron. Con los días nacen especies que nadie diseñó.
 
 La versión original era inteligencia artificial clásica: reglas lógicas que escribí a mano, una por una. En 2026 la reconstruí conversando con una IA generativa, fase por fase.
 
